@@ -22,6 +22,8 @@ export default defineConfig({
         "src/lib/api/types.ts",
         "src/lib/api.ts",
         "src/lib/utils.ts",
+        "src/app/p/[slug]/cancel/page.tsx",
+        "src/app/p/[slug]/success/page.tsx",
         "src/**/index.ts",
       ],
     },
